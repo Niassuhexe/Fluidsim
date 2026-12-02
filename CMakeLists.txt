@@ -8,11 +8,12 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(OPENGL_ROOT "C:/OpenGL")
 
 add_executable(Fluidsim
-    src/main.cpp
-    src/glad.c
+    "Source Files/main.cpp"
+    "Source Files/glad.c"
 )
 
 target_include_directories(Fluidsim PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Header Files"
     "${OPENGL_ROOT}/Include"
 )
 
